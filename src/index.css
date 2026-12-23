@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+body { @apply bg-slate-50 text-slate-800; }
+.card { @apply rounded-xl bg-white p-5 shadow; }
+.input { @apply w-full rounded-lg border border-slate-300 bg-white p-2; }
